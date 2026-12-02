@@ -50,8 +50,8 @@ const B=[
  {x:4,y:2,g:'gb',n:'Globo terráqueo',t:['Aprender no tiene fronteras.']},
  {x:2,y:4,g:'sd',n:'Pupitre',t:['Apuntes de Estructuras de Datos.']},
  {x:8,y:4,g:'sd',n:'Pupitre',t:['Una tarea para mañana... que se hace hoy en la noche.']},
- {x:2,y:6,g:'sd',n:'Pupitre',t:['Aquí se sentaba el que siempre llegaba temprano.']},
- {x:8,y:6,g:'sd',n:'Pupitre',t:['Examen sorpresa en 3... 2... 1...']}]},
+ {x:2,y:6,g:'sd',n:'Pupitre',t:['No debiste hacer sonar ese telefono kike ... :c.']},
+ {x:8,y:6,g:'sd',n:'Pupitre',t:['Examen anulado por plagio JAfksf que recuerdos.']}]},
 {id:'cursos',n:'CURSOS',r:'CURSOS',k:'cert',x:15,y:10,c:'#8a5cc7',d:'#63408f',
  items:Array.from({length:8},(_,i)=>({n:'Certificado '+(i+1),t:['Nombre del curso, institución y año.'],u:'https://example.com'})),
  decor:[
@@ -65,7 +65,7 @@ const B=[
  {x:9,y:3,g:'bn',n:'Puff',t:['Zona de descanso entre cursos.']},
  {x:9,y:2,g:'tr',n:'Trofeo',t:['Logro desbloqueado: aprender algo nuevo.']}]},
 {id:'bunker',n:'BÚNKER TESIS',r:'TESIS',k:'tesis',ext:'bunker',sk:['#4a5262','#343b4a','#6b7384','#5f687a','#d9a441','#ffd54a'],x:38,y:3,c:'#4a5262',d:'#343b4a',items:[
- {n:'Pantalla de tesis',g:'scr',t:['PROYECTO: [NOMBRE DE TU TESIS]','ESTADO: EN PROCESO. Aquí explicaré de qué trata, qué problema resuelve y cómo lo estoy construyendo.','Tecnologías: escribe aquí el stack que usas.','Esta pantalla se actualiza conforme avanza la investigación.']},
+ {n:'Pantalla de tesis',g:'scr',t:['PROYECTO: Desarrollo de un sistema inteligente para la identificación de patrones asociados a patologías pulmonares en radiografías torácicas como apoyo en el diagnóstico médico','ESTADO: EN PROCESO. ','Tecnologías: Python & Datasets.','Esta pantalla se actualiza conforme avanza la investigación.']},
  {n:'Repositorio de tesis',g:'repo',t:['Repositorio de GitHub de mi tesis.','Código, documentación y avances en tiempo real.'],u:'https://github.com/tuusuario/tu-tesis'}],
  decor:[
  {x:1,y:2,g:'sh',n:'Estante de víveres',t:['Latas, fideos instantáneos y café.','Provisiones para sobrevivir a la redacción de la tesis.']},
