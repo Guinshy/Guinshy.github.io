@@ -1,5 +1,4 @@
 // Configuración y contenido editable del portafolio.
-/* ===== EDITA TU CONTENIDO AQUÍ ===== n=título, t=páginas de texto, u=enlace (opcional) */
 const B=[
 {id:'museo',n:'PROYECTOS',r:'PROYECTOS',k:'proj',x:3,y:3,c:'#d64545',d:'#a23030',items:[
  {n:'Proyecto 1',t:['Describe aquí tu proyecto.','Stack: React, Node, etc.'],u:'https://github.com/'},
@@ -14,12 +13,12 @@ const B=[
  {x:8,y:2,g:'tr',n:'Trofeo',t:['Premio de una hackathon.','Cámbialo por tu logro real.']},
  {x:2,y:4,g:'bb',n:'Mesa de pruebas',t:['Cables, LEDs y prototipos por todos lados.']},
  {x:8,y:4,g:'imp',n:'Impresora 3D',t:['Imprimiendo un prototipo...','Faltan solo 14 horas.']}],
- more:{n:'Más proyectos',t:['¡Hay muchos más en mi perfil de GitHub!'],u:'https://github.com/tuusuario'}},
+ more:{n:'Más proyectos',t:['¡Hay muchos más en mi perfil de GitHub!'],u:'https://github.com/Guinshy'}},
 {id:'correo',n:'REDES SOCIALES',r:'REDES',k:'soc',x:10,y:3,c:'#3d7de0',d:'#2a5aa8',items:[
- {n:'TikTok',g:'tt',col:'#161823',t:['Videos cortos y contenido dev.'],u:'https://tiktok.com/'},
+ {n:'TikTok',g:'tt',col:'#161823',t:['Videos cortos y contenido dev.'],u:'https://www.tiktok.com/@guinshy'},
  {n:'YouTube',g:'yt',col:'#e62117',t:['Mi canal de YouTube.'],u:'https://www.youtube.com/@Guinshy'},
- {n:'Instagram',g:'ig',col:'#c13584',t:['Sígueme en Instagram.'],u:'https://instagram.com/'},
- {n:'LinkedIn',g:'in',col:'#0a66c2',t:['Conectemos profesionalmente.'],u:'https://linkedin.com/'}],
+ {n:'Instagram',g:'ig',col:'#c13584',t:['Sígueme en Instagram.'],u:'https://www.instagram.com/guinshy.md/'},
+ {n:'LinkedIn',g:'in',col:'#0a66c2',t:['Conectemos profesionalmente.'],u:'https://www.linkedin.com/in/salvador-luengas-341a66453/'}],
  decor:[
  {x:1,y:3,g:'sl',n:'Luz softbox',t:['Iluminación de estudio. Cero ojeras en cámara.']},
  {x:1,y:5,g:'tp',n:'Cámara',t:['Grabando... ¡sonríe!']},
