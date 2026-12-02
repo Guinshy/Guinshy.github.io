@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Portafolio interactivo estilo videojuego RPG.">
+  <title>Portafolio Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link rel="stylesheet" href="css/controls.css">
+</head>
+<body>
+<div id="stage"><canvas id="cv" width="240" height="160"></canvas>
+<div id="dlg"><b id="dn"></b><span id="dt"></span><a id="dl" target="_blank" rel="noopener">&gt; ABRIR ENLACE</a><span id="da"></span></div></div>
+<div id="ctl">CONTROLES<br>MOVER: W A S D<br>ACCIÓN: ENTER / A</div>
+<div id="pad"><div class="dp">
+<button data-d="1" style="grid-area:u">▲</button><button data-d="2" style="grid-area:l">◀</button>
+<button data-d="3" style="grid-area:r">▶</button><button data-d="0" style="grid-area:d">▼</button></div>
+<button id="pa">A</button></div>
+
+<div id="menu">
+<section id="title"><h1>PORTAFOLIO WEB<br>Salvador Luengas</h1><p style="font-size:10px;color:#9ad">Guinshy(Developer)</p>
+<button class="b blink" id="start" autofocus>PRESIONA START</button></section>
+<section id="creator"><h1 style="font-size:16px">CREA TU PERSONAJE</h1>
+<canvas id="pv" width="16" height="16"></canvas><div id="opts" style="display:flex;flex-direction:column;gap:12px"></div>
+<button class="b" id="go">Comenzar</button></section>
+</div>
+
+<script defer src="js/config.js"></script>
+<script defer src="js/character.js"></script>
+<script defer src="js/world.js"></script>
+<script defer src="js/game.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+#pad{display:none;position:fixed;left:0;right:0;bottom:env(safe-area-inset-bottom,0px);padding:12px 20px;align-items:flex-end;justify-content:space-between;z-index:5;pointer-events:none}
+#pad button{pointer-events:auto;opacity:.85}
+#ctl{display:none;position:fixed;top:calc(env(safe-area-inset-top,0px) + 8px);right:8px;z-index:5;background:rgba(0,0,0,.6);border:2px solid #fff;padding:8px 10px;font-size:8px;line-height:1.9;text-align:left}
+body.play #ctl{display:block}
+@media(pointer:coarse){#ctl{display:none!important}}
+@media(pointer:coarse){#pad{display:flex}}
+.dp{display:grid;grid-template:repeat(3,44px)/repeat(3,44px);grid-template-areas:". u ." "l . r" ". d ."}
+#pad button{touch-action:none;background:#2c3050;color:#fff;border:3px solid #fff;font:inherit;font-size:14px;border-radius:6px}
+#pa{width:70px;height:70px;border-radius:50%!important;background:#d64545!important}
+.blink{animation:bl 1s steps(2) infinite;font-size:12px}
+
+/* En móviles, deja espacio para las flechas y el botón de acción. */
+@media(pointer:coarse){
+  #dlg{
+    bottom:calc(160px + env(safe-area-inset-bottom,0px));
+    max-height:35vh;
+    overflow-y:auto;
+  }
+}
